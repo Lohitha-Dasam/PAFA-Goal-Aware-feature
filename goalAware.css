@@ -1,0 +1,102 @@
+/* src/styles/goalAware.css */
+:root{
+    --bg:#f7f9fc;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --text:#0f172a;
+    --line:#e5e7eb;
+    --brand:#2563eb;
+    --ok:#059669;
+    --warn:#f59e0b;
+    --danger:#dc2626;
+    --radius:12px;
+    --shadow:0 6px 20px rgba(15, 23, 42, 0.08);
+  }
+  
+  *{box-sizing:border-box}
+  body,html,#root{height:100%}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  
+  .ga-page{min-height:100%;display:flex;flex-direction:column}
+  .ga-header{padding:24px 16px 8px;max-width:1100px;margin:0 auto}
+  .ga-header h1{margin:0;font-size:28px;letter-spacing:.2px}
+  .ga-subtitle{color:var(--muted);margin-top:6px}
+  
+  .ga-container{max-width:1100px;margin:8px auto 24px;padding:0 16px;flex:1;width:100%}
+  .ga-footer{max-width:1100px;margin:0 auto;padding:0 16px 24px;color:var(--muted)}
+  
+  .ga-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  @media (max-width:900px){
+    .ga-grid{grid-template-columns:1fr}
+  }
+  
+  .ga-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:18px;
+  }
+  .ga-col-span-2{grid-column:span 2}
+  @media (max-width:900px){.ga-col-span-2{grid-column:span 1}}
+  
+  .ga-card-title{margin:0 0 12px 0;font-size:18px}
+  
+  .ga-form{display:grid;gap:12px}
+  .ga-form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:560px){.ga-form-row{grid-template-columns:1fr}}
+  
+  .ga-form label{display:grid;gap:6px;font-size:13px;color:#334155}
+  .ga-form input,
+  .ga-form select{
+    padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;outline:none;
+  }
+  .ga-form input:focus,
+  .ga-form select:focus{border-color:#c7d2fe;box-shadow:0 0 0 3px #e0e7ff}
+  
+  .ga-actions{display:flex;gap:10px;margin-top:2px}
+  .ga-btn{
+    border:1px solid var(--line);background:#f8fafc;color:#111827;border-radius:10px;padding:10px 12px;cursor:pointer;
+  }
+  .ga-btn:hover{background:#f1f5f9}
+  .ga-btn-primary{
+    background:var(--brand);border-color:var(--brand);color:#fff;
+  }
+  .ga-btn-primary:hover{filter:brightness(0.95)}
+  
+  .ga-goal-card{border:1px dashed var(--line);border-radius:10px;padding:12px;margin-top:12px}
+  .ga-goal-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+  .ga-goal-name{font-weight:600}
+  .ga-badge{font-size:12px;padding:4px 8px;border-radius:999px;border:1px solid var(--line);background:#f8fafc}
+  .ga-badge-high{border-color:#fee2e2;background:#fef2f2;color:#991b1b}
+  .ga-badge-medium{border-color:#e0e7ff;background:#eef2ff;color:#3730a3}
+  .ga-badge-low{border-color:#dcfce7;background:#ecfdf5;color:#166534}
+  
+  .ga-goal-row{display:flex;justify-content:space-between;color:#334155;margin-top:4px}
+  
+  .ga-progress{margin-top:10px}
+  .ga-progress-top{display:flex;justify-content:space-between;font-size:12px;color:#334155;margin-bottom:6px}
+  .ga-progress-bar{height:10px;background:#f1f5f9;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+  .ga-progress-fill{height:100%;background:linear-gradient(90deg,var(--brand),#7c3aed)}
+  
+  .ga-list{margin-top:10px}
+  .ga-list-title{font-weight:600;margin-bottom:6px}
+  .ga-items{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .ga-item{padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .ga-item-main{font-weight:600}
+  .ga-item-sub{color:var(--muted);font-size:12px}
+  
+  .ga-empty{padding:10px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);background:#fafafa}
+  
+  .ga-alerts{display:grid;gap:10px}
+  .ga-alert{
+    border-left:4px solid var(--line);
+    border:1px solid var(--line);
+    padding:12px;border-radius:10px;background:#fff;
+  }
+  .ga-alert-title{font-weight:700;margin-bottom:4px}
+  .ga-alert-text{color:#334155}
